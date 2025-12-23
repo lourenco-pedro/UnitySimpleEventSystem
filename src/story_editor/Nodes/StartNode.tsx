@@ -1,8 +1,9 @@
 import './Nodes.css'
 import { LabeledHandle } from '../Handles';
 import { useNodeId } from '@xyflow/react';
+import { memo } from 'react';
 
-function StartNode() {
+function StartNodeInternal() {
     const nodeId = useNodeId();
 
     return (<div className='startNode'>
@@ -17,4 +18,4 @@ function StartNode() {
     </div>);
 }
 
-export { StartNode };
+export const StartNode = memo(StartNodeInternal);

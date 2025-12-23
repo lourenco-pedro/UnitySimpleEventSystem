@@ -1,11 +1,11 @@
 /* eslint-disable react-hooks/set-state-in-effect */
-import { useNodeId, useNodes, useReactFlow } from '@xyflow/react'
+import { useNodeId, useNodesData, useReactFlow } from '@xyflow/react'
 import { LabeledHandle } from '../Handles'
 
 import '../../App.css'
 import './Nodes.css'
 
-import { useEffect, useState } from 'react';
+import { memo, useCallback, useEffect, useState } from 'react';
 import type { MyNode } from '../storyEditor';
 import { useOverlayPanel } from '../providers/OverlayPanelProvider';
 import { getBackgroundNames, getBackgroundPath } from '../backgroundUtils';
@@ -14,7 +14,7 @@ import { Button } from '../Components';
 function TextContainerNode() {
 
     const nodeId = useNodeId();
-    const nodes = useNodes();
+    const nodeData = useNodesData(nodeId!);
     const flow = useReactFlow();
     const overlayPanel = useOverlayPanel();
 
@@ -22,30 +22,20 @@ function TextContainerNode() {
     const [text, setText] = useState<string>('');
     const [refreshCounter, setRefreshCounter] = useState<number>(0);
 
-    function getNodeData(nodeId: string): MyNode | null {
-        const node = nodes.find(n => n.id === nodeId);
-        return node ? node as MyNode : null;
-    }
+    useEffect(() => {
+        if (nodeId == null || !nodeData)
+            return;
+        setNode(nodeData as MyNode);
+    }, [nodeId, nodeData, refreshCounter]);
 
     useEffect(() => {
-        if (nodeId == null)
-            return;
-        const nodeData = getNodeData(nodeId);
-        setNode(nodeData);
-    }, [nodeId, refreshCounter]);
-
-    useEffect(() => {
-        if (nodeId == null)
-            return;
-
-        const node = getNodeData(nodeId);
         if (node == null)
             return;
 
         setText(node.data.frame.containerText || '');
     }, [node]);
 
-    function openBackgroundSelection() {
+    const openBackgroundSelection = useCallback(() => {
         overlayPanel.draw(<div style={{ padding: '10px' }}>
             <h3>Select background</h3>
             <div style={{
@@ -77,7 +67,7 @@ function TextContainerNode() {
                         borderRadius: '5px',
                         overflow: 'hidden'
                     }}>
-                        <img src={getBackgroundPath(bg)} alt={`Background ${idx}`} style={{
+                        <img src={getBackgroundPath(bg) || ''} alt={`Background ${idx}`} style={{
                             width: '100%',
                             height: '100px',
                             objectFit: 'cover'
@@ -86,7 +76,7 @@ function TextContainerNode() {
                 ))}
             </div>
         </div>);
-    }
+    }, [overlayPanel, flow, nodeId, setRefreshCounter]);
 
     return (<div className="textContainerNode">
         <header className='node-header'>
@@ -115,10 +105,6 @@ function TextContainerNode() {
                 if (nodeId == null)
                     return;
 
-                const node = getNodeData(nodeId);
-                if (node == null)
-                    return;
-
                 setText(event.target.value);
                 flow.setNodes((nds) => {
                     return nds.map(n => {
@@ -134,4 +120,4 @@ function TextContainerNode() {
     </div >)
 }
 
-export default TextContainerNode;
+export default memo(TextContainerNode);

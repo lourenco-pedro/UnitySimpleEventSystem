@@ -1,17 +1,17 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable react-hooks/set-state-in-effect */
-import { useNodeId, useNodes, useReactFlow } from '@xyflow/react';
+import { useNodeId, useNodesData, useReactFlow } from '@xyflow/react';
 import { LabeledHandle } from '../Handles';
 import { Select } from '../Components';
 import './Nodes.css';
-import { useEffect, useState } from 'react';
+import { memo, useCallback, useEffect, useState } from 'react';
 import type { MyNode } from '../storyEditor';
 import { useStory } from '../../story/hooks/useStory';
 import type { ProgressionNodeData, ProgressionOperation } from '../../models';
 
-function ProgressionNode() {
+function ProgressionNodeInternal() {
     const nodeId = useNodeId();
-    const nodes = useNodes();
+    const nodeData = useNodesData(nodeId!);
     const flow = useReactFlow();
     const story = useStory();
 
@@ -20,20 +20,12 @@ function ProgressionNode() {
     const [operation, setOperation] = useState<ProgressionOperation>('SET');
     const [value, setValue] = useState<number>(0);
 
-    function getNodeData(nodeId: string): MyNode | null {
-        const node = nodes.find(n => n.id === nodeId);
-        return node ? node as MyNode : null;
-    }
+    useEffect(() => {
+        if (nodeId == null || !nodeData) return;
+        setNode(nodeData as MyNode);
+    }, [nodeId, nodeData]);
 
     useEffect(() => {
-        if (nodeId == null) return;
-        const nodeData = getNodeData(nodeId);
-        setNode(nodeData);
-    }, [nodeId]);
-
-    useEffect(() => {
-        if (nodeId == null) return;
-        const node = getNodeData(nodeId);
         if (node == null || node.data.frame.progressionData == null) return;
 
         const data = node.data.frame.progressionData as ProgressionNodeData | undefined;
@@ -44,7 +36,7 @@ function ProgressionNode() {
         }
     }, [node]);
 
-    const updateNodeData = (updates: Partial<ProgressionNodeData>) => {
+    const updateNodeData = useCallback((updates: Partial<ProgressionNodeData>) => {
         flow.setNodes((nodes) => {
             return nodes.map(n => {
                 if (n.id === nodeId) {
@@ -64,19 +56,18 @@ function ProgressionNode() {
                 return n;
             });
         });
-    };
+    }, [flow, nodeId]);
 
-    const handleVariableChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
-        const newVariableId = e.target.value;
-        setVariableId(newVariableId);
-        updateNodeData({ variableId: newVariableId });
-    };
+    const handleVariableChange = useCallback((value: string) => {
+        setVariableId(value);
+        updateNodeData({ variableId: value });
+    }, [updateNodeData]);
 
-    const handleOperationChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
-        const newOperation = e.target.value as ProgressionOperation;
+    const handleOperationChange = useCallback((value: string) => {
+        const newOperation = value as ProgressionOperation;
         setOperation(newOperation);
         updateNodeData({ operation: newOperation });
-    };
+    }, [updateNodeData]);
 
     const handleValueChange = (e: React.ChangeEvent<HTMLInputElement>) => {
         const newValue = parseInt(e.target.value, 10);
@@ -109,10 +100,7 @@ function ProgressionNode() {
                     label="Variable"
                     value={variableId}
                     options={variableIds.map(id => ({ value: id, label: id }))}
-                    onChange={(value) => {
-                        setVariableId(value);
-                        updateNodeData({ variableId: value });
-                    }}
+                    onChange={handleVariableChange}
                     placeholder="Select variable..."
                 />
 
@@ -124,10 +112,7 @@ function ProgressionNode() {
                         { value: 'ADD', label: 'ADD' },
                         { value: 'SUBTRACT', label: 'SUBTRACT' }
                     ]}
-                    onChange={(value) => {
-                        setOperation(value as ProgressionOperation);
-                        updateNodeData({ operation: value as ProgressionOperation });
-                    }}
+                    onChange={handleOperationChange}
                     placeholder="Select operation..."
                 />
 
@@ -152,4 +137,4 @@ function ProgressionNode() {
     );
 }
 
-export { ProgressionNode };
+export const ProgressionNode = memo(ProgressionNodeInternal);

@@ -5,8 +5,8 @@ import './Nodes.css'
 import { LabeledHandle, TextHandle } from '../Handles';
 import { FrameViewer } from '../../story';
 import { Separator, Button, Select } from '../Components';
-import { useEffect, useState } from 'react';
-import { useNodeId, useNodes, useReactFlow } from '@xyflow/react';
+import { memo, useCallback, useEffect, useState } from 'react';
+import { useNodeId, useNodesData, useReactFlow } from '@xyflow/react';
 
 import { v4 as uuidv4 } from 'uuid';
 import type { MyNode } from '../storyEditor';
@@ -27,33 +27,23 @@ function FrameNode() {
 
     const story = useStory();
     const nodeId = useNodeId();
-    const nodes = useNodes();
+    const nodeData = useNodesData(nodeId!);
     const flow = useReactFlow();
 
     const overlayPanel = useOverlayPanel();
 
-    function getNodeData(nodeId: string): MyNode | null {
-        const node = nodes.find(n => n.id === nodeId);
-        return node ? node as MyNode : null;
-    }
-
-    function findEdgeBySourceHandle(sourceHandleId: string) {
+    const findEdgeBySourceHandle = useCallback((sourceHandleId: string) => {
         const edges = flow.getEdges();
         return edges.find(e => e.sourceHandle === sourceHandleId);
-    }
+    }, [flow]);
 
     useEffect(()=>{
-        if (nodeId == null)
+        if (nodeId == null || !nodeData)
             return;
-        const nodeData = getNodeData(nodeId);
-        setNode(nodeData);
-    }, [ nodeId, refreshCounter ]);
+        setNode(nodeData as MyNode);
+    }, [ nodeId, nodeData, refreshCounter ]);
 
     useEffect(() => {
-        if (nodeId == null)
-            return;
-
-        const node = getNodeData(nodeId);
         if (node == null)
             return;
 
@@ -306,23 +296,29 @@ function FrameNode() {
                     if (nodeId == null)
                         return;
 
-                    const node = getNodeData(nodeId);
-                    if (node == null)
-                        return;
-
                     setSpeaker(event.target.value);
                     flow.setNodes((nds) => {
                         return nds.map(n => {
                             if (n.id === nodeId) {
                                 const myNode = n as MyNode;
-                                if (myNode.data.frame.speech === undefined) {
-                                    myNode.data.frame.speech = {
-                                        text: '',
-                                        who: '',
-                                        answers: []
-                                    };
-                                }
-                                myNode.data.frame.speech!.who = event.target.value;
+                                const newSpeech = myNode.data.frame.speech || {
+                                    text: '',
+                                    who: '',
+                                    answers: []
+                                };
+                                return {
+                                    ...myNode,
+                                    data: {
+                                        ...myNode.data,
+                                        frame: {
+                                            ...myNode.data.frame,
+                                            speech: {
+                                                ...newSpeech,
+                                                who: event.target.value
+                                            }
+                                        }
+                                    }
+                                };
                             }
                             return n;
                         });
@@ -333,16 +329,29 @@ function FrameNode() {
                     if (nodeId == null)
                         return;
 
-                    const node = getNodeData(nodeId);
-                    if (node == null)
-                        return;
-
                     setText(event.target.value);
                     flow.setNodes((nds) => {
                         return nds.map(n => {
                             if (n.id === nodeId) {
                                 const myNode = n as MyNode;
-                                myNode.data.frame.speech!.text = event.target.value;
+                                const newSpeech = myNode.data.frame.speech || {
+                                    text: '',
+                                    who: '',
+                                    answers: []
+                                };
+                                return {
+                                    ...myNode,
+                                    data: {
+                                        ...myNode.data,
+                                        frame: {
+                                            ...myNode.data.frame,
+                                            speech: {
+                                                ...newSpeech,
+                                                text: event.target.value
+                                            }
+                                        }
+                                    }
+                                };
                             }
                             return n;
                         });
@@ -364,7 +373,21 @@ function FrameNode() {
                                         if (n.id === nodeId) {
                                             const myNode = n as MyNode;
                                             if (myNode.data.frame.speech && myNode.data.frame.speech.answers) {
-                                                myNode.data.frame.speech.answers.splice(index, 1);
+                                                const newAnswers = [...myNode.data.frame.speech.answers];
+                                                newAnswers.splice(index, 1);
+                                                return {
+                                                    ...myNode,
+                                                    data: {
+                                                        ...myNode.data,
+                                                        frame: {
+                                                            ...myNode.data.frame,
+                                                            speech: {
+                                                                ...myNode.data.frame.speech,
+                                                                answers: newAnswers
+                                                            }
+                                                        }
+                                                    }
+                                                };
                                             }
                                         }
                                         return n;
@@ -400,7 +423,26 @@ function FrameNode() {
                                     return nds.map(n => {
                                         if (n.id === nodeId) {
                                             const myNode = n as MyNode;
-                                            myNode.data.frame.speech!.answers[index].text = value;
+                                            if (myNode.data.frame.speech) {
+                                                const newAnswers = [...myNode.data.frame.speech.answers];
+                                                newAnswers[index] = {
+                                                    ...newAnswers[index],
+                                                    text: value
+                                                };
+                                                return {
+                                                    ...myNode,
+                                                    data: {
+                                                        ...myNode.data,
+                                                        frame: {
+                                                            ...myNode.data.frame,
+                                                            speech: {
+                                                                ...myNode.data.frame.speech,
+                                                                answers: newAnswers
+                                                            }
+                                                        }
+                                                    }
+                                                };
+                                            }
                                         }
                                         return n;
                                     });
@@ -422,19 +464,31 @@ function FrameNode() {
                         if (n.id === nodeId) {
                             const myNode = n as MyNode;
 
-                            if (myNode.data.frame.speech === undefined) {
-                                myNode.data.frame.speech = {
-                                    text: '',
-                                    who: '',
-                                    answers: []
-                                };
-                            }
+                            const currentSpeech = myNode.data.frame.speech || {
+                                text: '',
+                                who: '',
+                                answers: []
+                            };
 
-                            myNode.data.frame.speech!.answers.push({
+                            const newAnswers = [...currentSpeech.answers, {
                                 answerId: answerId,
                                 redirect: 'end_chapter',
                                 text: answerText
-                            });
+                            }];
+
+                            return {
+                                ...myNode,
+                                data: {
+                                    ...myNode.data,
+                                    frame: {
+                                        ...myNode.data.frame,
+                                        speech: {
+                                            ...currentSpeech,
+                                            answers: newAnswers
+                                        }
+                                    }
+                                }
+                            };
                         }
                         return n;
                     });
@@ -446,4 +500,4 @@ function FrameNode() {
     );
 }
 
-export default FrameNode;
+export default memo(FrameNode);

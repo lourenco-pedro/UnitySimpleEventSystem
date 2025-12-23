@@ -1,10 +1,10 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable react-hooks/exhaustive-deps */
 /* eslint-disable react-hooks/set-state-in-effect */
-import { useNodeId, useNodes, useReactFlow } from "@xyflow/react";
+import { useNodeId, useNodesData, useReactFlow } from "@xyflow/react";
 import { LabeledHandle } from "../Handles";
 import PointAndClickViewer from "../../story/Viewers/PointAndClickViewer";
-import { useEffect, useState } from "react";
+import { memo, useCallback, useEffect, useState } from "react";
 import type { MyNode } from "../storyEditor";
 import { Editor } from "../utilities";
 import PointAndClickEditorView from "../PointAndClickEditorView";
@@ -16,36 +16,26 @@ import type { Frame } from "../../models";
 function PointAndClickNode() {
 
     const nodeId = useNodeId();
-    const nodes = useNodes();
+    const nodeData = useNodesData(nodeId!);
     const flow = useReactFlow();
     const overlayPanel = useOverlayPanel();
 
     const [node, setNode] = useState<MyNode | null>(null);
     const [refreshCounter, setRefreshCounter] = useState<number>(0);
 
-    function getNodeData(nodeId: string): MyNode | null {
-        const node = nodes.find(n => n.id === nodeId);
-        return node ? node as MyNode : null;
-    }
+    useEffect(() => {
+        if (nodeId == null || !nodeData)
+            return;
+        setNode(nodeData as MyNode);
+    }, [nodeId, nodeData, refreshCounter]);
 
     useEffect(() => {
-        if (nodeId == null)
-            return;
-        const nodeData = getNodeData(nodeId);
-        setNode(nodeData);
-    }, [nodeId, refreshCounter]);
-
-    useEffect(() => {
-        if (nodeId == null)
-            return;
-
-        const node = getNodeData(nodeId);
         if (node == null)
             return;
 
     }, [node]);
 
-    const handleOnFrameChange = (frame : Frame)=>{
+    const handleOnFrameChange = useCallback((frame : Frame) => {
         flow.setNodes((nodes) => {
             return nodes.map(n => {
                 if (n.id === nodeId) {
@@ -58,9 +48,9 @@ function PointAndClickNode() {
                 return n;
             });
         });
-    };
+    }, [flow, nodeId]);
 
-    function openBackgroundSelection() {
+    const openBackgroundSelection = useCallback(() => {
         overlayPanel.draw(<div style={{ padding: '10px' }}>
             <h3>Select background</h3>
             <div style={{
@@ -101,7 +91,7 @@ function PointAndClickNode() {
                 ))}
             </div>
         </div>);
-    }
+    }, [flow, nodeId, overlayPanel]);
 
 
     return (<div className="pointAndClickNode">
@@ -160,4 +150,4 @@ function PointAndClickNode() {
     </div>);
 }
 
-export default PointAndClickNode;
+export default memo(PointAndClickNode);

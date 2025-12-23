@@ -1,4 +1,5 @@
 import { Handle, Position } from "@xyflow/react";
+import { memo } from "react";
 
 interface LabeledHandleProps {
     id : string,
@@ -7,7 +8,7 @@ interface LabeledHandleProps {
     align ?: 'left' | 'right'
 }
 
-function LabeledHandle(props: LabeledHandleProps) {
+function LabeledHandleInternal(props: LabeledHandleProps) {
     return (
         <div style={{
             position: 'relative'
@@ -29,4 +30,4 @@ function LabeledHandle(props: LabeledHandleProps) {
     );
 }
 
-export default LabeledHandle;
+export default memo(LabeledHandleInternal);

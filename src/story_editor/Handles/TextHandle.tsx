@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { DeleteOutlined } from "@ant-design/icons";
 import { Handle, Position } from "@xyflow/react";
-import { useRef, useEffect } from "react";
+import { useRef, useEffect, useCallback, memo } from "react";
 
 interface LabeledHandleTextProps {
     id: string | null;
@@ -12,27 +12,28 @@ interface LabeledHandleTextProps {
     onDelete?: ()=>void
 }
 
-function TextHandle(props: LabeledHandleTextProps) {
+function TextHandleInternal(props: LabeledHandleTextProps) {
+    const { value, onChange, align } = props;
     const textareaRef = useRef<HTMLTextAreaElement | null>(null);
 
-    const isRight = props.align === "right" || props.align === undefined;
+    const isRight = align === "right" || align === undefined;
 
-    const autoResize = () => {
+    const autoResize = useCallback(() => {
         const el = textareaRef.current;
         if (!el) return;
 
         el.style.height = "auto";
         el.style.height = `${el.scrollHeight}px`;
-    };
+    }, []);
 
     useEffect(() => {
         autoResize();
-    }, [props.value]);
+    }, [value, autoResize]);
 
-    const handleChange = (e: any) => {
-        props.onChange(e.target.value);
+    const handleChange = useCallback((e: any) => {
+        onChange(e.target.value);
         autoResize();
-    };
+    }, [onChange, autoResize]);
 
     return (
         <div
@@ -56,7 +57,7 @@ function TextHandle(props: LabeledHandleTextProps) {
             <DeleteOutlined className="m_h_2" onClick={()=> props.onDelete?.()}/>
             <textarea
                 ref={textareaRef}
-                value={props.value}
+                value={value}
                 onChange={handleChange}
                 rows={1}
                 maxLength={50}
@@ -80,4 +81,4 @@ function TextHandle(props: LabeledHandleTextProps) {
     );
 }
 
-export default TextHandle;
+export default memo(TextHandleInternal);
