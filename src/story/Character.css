@@ -1,0 +1,12 @@
+.character
+{
+    z-index: 11;
+    transform-origin: top left;
+    position: absolute;
+}
+
+.character-debug{
+    border-width: 5px;
+    border-color: black;
+    border-style: solid;
+}

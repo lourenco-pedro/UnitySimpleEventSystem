@@ -1,0 +1,117 @@
+.point-and-click-editor-view {
+    width: 1360px;
+    height: 768px;
+    position: relative;
+    background-color: #000;
+    background-size: cover;
+    background-position: center;
+}
+
+.content {
+    width: 100%;
+    height: 100%;
+}
+
+.overlay-hud-header {
+    position: absolute;
+    width: 100%;
+    height: 80px;
+    top: 0px;
+    left: 0px;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    pointer-events: none;
+}
+
+.overlay-hud-header.visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.overlay-hud-header.hidden {
+    opacity: 0;
+    transform: translateY(-20px);
+    pointer-events: none;
+}
+
+.overlay-hud-header > div {
+    font-size: 20px;
+    width: 95%;
+    /* background-color: white;
+    border: 2px solid white; */
+    background-color: #24292E;
+    border: 2px solid #24292E;
+    border-radius: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.header-button{
+    margin: 0 2.5px;
+    padding: 0px 10px;
+    border-radius: 100px;
+    font-size: 24px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.header-button:hover{
+    transform: scale(1.03);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.left-sidepanel {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 300px;
+    height: 100%;
+    background-color: #24292E;
+    border-right: 2px solid #444;
+    z-index: 21;
+    padding: 20px;
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.3);
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    overflow-y: auto;
+}
+
+.left-sidepanel.visible {
+    transform: translateX(0);
+}
+
+.left-sidepanel.hidden {
+    transform: translateX(-100%);
+}
+
+.left-sidepanel h3 {
+    color: white;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.left-sidepanel .close-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 5px 10px;
+    transition: color 0.2s ease;
+}
+
+.left-sidepanel .close-button:hover {
+    color: #ccc;
+}

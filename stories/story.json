@@ -1,0 +1,626 @@
+{
+  "story": {
+    "startingFrameId": "node-1765757218047",
+    "frames": [
+      {
+        "id": "node-1765757218047",
+        "defaultRedirect": "node-1765759646682",
+        "characters": [
+          {
+            "characterImage": "/src/assets/story/characters/bela/char_bella_15.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "speech": {
+          "text": "Welcome to this story. It is about a love between an intruser and a inoncent girl.",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        },
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png"
+      },
+      {
+        "id": "node-1765759646682",
+        "defaultRedirect": "node-1765759733259",
+        "characters": [
+          {
+            "characterImage": "/src/assets/story/characters/bela/char_bella_12.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "So, how do you want to start this. You can choose a difficulty.",
+          "who": "Bela Dimitrescu",
+          "answers": [
+            {
+              "answerId": "answer_8eda1814-7592-4d59-9e2f-077a98a1aca9",
+              "redirect": "node-1765759733259",
+              "text": "Normal"
+            },
+            {
+              "answerId": "answer_89f5d52d-157f-4818-b4cd-02d310ca0aef",
+              "redirect": "node-1765759843194",
+              "text": "Dificil"
+            }
+          ]
+        }
+      },
+      {
+        "id": "node-1765759733259",
+        "defaultRedirect": "node-1765759817465",
+        "characters": [
+          {
+            "characterImage": "/src/assets/story/characters/bela/char_bella_2.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Dificuldade normal? Interessante, achei que fosse ter mais coragem...",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1765759817465",
+        "defaultRedirect": "node-1765769992211",
+        "characters": [
+          {
+            "characterImage": "/src/assets/story/characters/bela/char_bella_1.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Bom, se é assim que quer. Vamos la!",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1765759843194",
+        "defaultRedirect": "node-1765760155950",
+        "characters": [
+          {
+            "characterImage": "/src/assets/story/characters/bela/char_bella_2.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Hmmm... Difícil, interessante. Não esperava isso de você",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1765760155950",
+        "defaultRedirect": "node-1765761016757",
+        "characters": [
+          {
+            "characterImage": "/src/assets/story/characters/bela/char_bella_1.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Vai ser interessante. Vamos descobrir quais serão suas escolhas...",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1765761016757",
+        "defaultRedirect": "node-1765761662677",
+        "characters": [],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Somewhere in the castle...",
+          "who": "",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1765761662677",
+        "defaultRedirect": "node-1765761703632",
+        "characters": [
+          {
+            "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_00.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_01_desktop.png",
+        "speech": {
+          "text": "Ahh então você optou por escolher o caminho difícil.",
+          "who": "Cassandra Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1765761703632",
+        "defaultRedirect": "node-1765759817465",
+        "characters": [
+          {
+            "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_01.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_01_desktop.png",
+        "speech": {
+          "text": "Eu tenho muita dó deo você. AHAHAHAH",
+          "who": "Cassandra Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1765769992211",
+        "defaultRedirect": "end_chapter",
+        "characters": [],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Empty frame",
+          "who": "Narrator",
+          "answers": []
+        },
+        "containerText": "dasdadsdsadsad"
+      }
+    ],
+    "variables": {
+      "bela_loveometer": "Bela",
+      "daniela_loveometer": "Daniela",
+      "cassandra_loveometer": "Cassandra"
+    }
+  },
+  "editor": {
+    "nodes": [
+      {
+        "id": "start",
+        "type": "startNode",
+        "position": {
+          "x": -59.60189583902718,
+          "y": -248.68563900413704
+        },
+        "data": {
+          "frame": {
+            "id": "",
+            "defaultRedirect": "end_chapter",
+            "characters": []
+          }
+        },
+        "measured": {
+          "width": 100,
+          "height": 90
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765757218047",
+        "type": "frameNode",
+        "position": {
+          "x": 165.53729018863262,
+          "y": -285.39475585944285
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765757218047",
+            "defaultRedirect": "node-1765759646682",
+            "characters": [
+              {
+                "characterImage": "/src/assets/story/characters/bela/char_bella_15.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "speech": {
+              "text": "Welcome to this story. It is about a love between an intruser and a inoncent girl.",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            },
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png"
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 418
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765759646682",
+        "type": "frameNode",
+        "position": {
+          "x": 434.8680082748497,
+          "y": -286.8201990083121
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765759646682",
+            "defaultRedirect": "node-1765759733259",
+            "characters": [
+              {
+                "characterImage": "/src/assets/story/characters/bela/char_bella_12.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "So, how do you want to start this. You can choose a difficulty.",
+              "who": "Bela Dimitrescu",
+              "answers": [
+                {
+                  "answerId": "answer_8eda1814-7592-4d59-9e2f-077a98a1aca9",
+                  "redirect": "node-1765759733259",
+                  "text": "Normal"
+                },
+                {
+                  "answerId": "answer_89f5d52d-157f-4818-b4cd-02d310ca0aef",
+                  "redirect": "node-1765759843194",
+                  "text": "Dificil"
+                }
+              ]
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 456
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765759733259",
+        "type": "frameNode",
+        "position": {
+          "x": 756.8680082748494,
+          "y": -395.320199008312
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765759733259",
+            "defaultRedirect": "node-1765759817465",
+            "characters": [
+              {
+                "characterImage": "/src/assets/story/characters/bela/char_bella_2.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Dificuldade normal? Interessante, achei que fosse ter mais coragem...",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 418
+        },
+        "selected": true,
+        "dragging": false
+      },
+      {
+        "id": "node-1765759817465",
+        "type": "frameNode",
+        "position": {
+          "x": 2435.85683095971,
+          "y": -438.73078048719714
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765759817465",
+            "defaultRedirect": "node-1765769992211",
+            "characters": [
+              {
+                "characterImage": "/src/assets/story/characters/bela/char_bella_1.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Bom, se é assim que quer. Vamos la!",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 418
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765759843194",
+        "type": "frameNode",
+        "position": {
+          "x": 746.1512384755539,
+          "y": 109.3294371433073
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765759843194",
+            "defaultRedirect": "node-1765760155950",
+            "characters": [
+              {
+                "characterImage": "/src/assets/story/characters/bela/char_bella_2.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Hmmm... Difícil, interessante. Não esperava isso de você",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 418
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765760155950",
+        "type": "frameNode",
+        "position": {
+          "x": 1061.4024677140126,
+          "y": 119.58601384942199
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765760155950",
+            "defaultRedirect": "node-1765761016757",
+            "characters": [
+              {
+                "characterImage": "/src/assets/story/characters/bela/char_bella_1.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Vai ser interessante. Vamos descobrir quais serão suas escolhas...",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 418
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765761016757",
+        "type": "frameNode",
+        "position": {
+          "x": 1404.7109436995286,
+          "y": 57.793486058106204
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765761016757",
+            "defaultRedirect": "node-1765761662677",
+            "characters": [],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Somewhere in the castle...",
+              "who": "",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 418
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765761662677",
+        "type": "frameNode",
+        "position": {
+          "x": 1727.245188404078,
+          "y": 85.5799378350682
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765761662677",
+            "defaultRedirect": "node-1765761703632",
+            "characters": [
+              {
+                "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_00.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_01_desktop.png",
+            "speech": {
+              "text": "Ahh então você optou por escolher o caminho difícil.",
+              "who": "Cassandra Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 418
+        },
+        "selected": false
+      },
+      {
+        "id": "node-1765761703632",
+        "type": "frameNode",
+        "position": {
+          "x": 2076.4494883231764,
+          "y": 98.21561974003555
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765761703632",
+            "defaultRedirect": "node-1765759817465",
+            "characters": [
+              {
+                "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_01.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_01_desktop.png",
+            "speech": {
+              "text": "Eu tenho muita dó deo você. AHAHAHAH",
+              "who": "Cassandra Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 418
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765769992211",
+        "type": "textContainerNode",
+        "position": {
+          "x": 2794.030967637754,
+          "y": -462.80652634585755
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765769992211",
+            "defaultRedirect": "end_chapter",
+            "characters": [],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Empty frame",
+              "who": "Narrator",
+              "answers": []
+            },
+            "containerText": "dasdadsdsadsad"
+          }
+        },
+        "measured": {
+          "width": 250,
+          "height": 671
+        },
+        "selected": false,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge-1765759646682",
+        "source": "node-1765757218047",
+        "target": "node-1765759646682",
+        "sourceHandle": "default_redirect_node-1765757218047"
+      },
+      {
+        "source": "node-1765759646682",
+        "sourceHandle": "answer_8eda1814-7592-4d59-9e2f-077a98a1aca9",
+        "target": "node-1765759733259",
+        "targetHandle": "input_node-1765759733259",
+        "id": "xy-edge__node-1765759646682answer_8eda1814-7592-4d59-9e2f-077a98a1aca9-node-1765759733259input_node-1765759733259"
+      },
+      {
+        "id": "edge-1765760155950",
+        "source": "node-1765759843194",
+        "target": "node-1765760155950",
+        "sourceHandle": "default_redirect_node-1765759843194"
+      },
+      {
+        "source": "node-1765759646682",
+        "sourceHandle": "answer_89f5d52d-157f-4818-b4cd-02d310ca0aef",
+        "target": "node-1765759843194",
+        "targetHandle": "input_node-1765759843194",
+        "id": "xy-edge__node-1765759646682answer_89f5d52d-157f-4818-b4cd-02d310ca0aef-node-1765759843194input_node-1765759843194"
+      },
+      {
+        "id": "edge-1765761016757",
+        "source": "node-1765760155950",
+        "target": "node-1765761016757",
+        "sourceHandle": "default_redirect_node-1765760155950"
+      },
+      {
+        "id": "edge-1765761662677",
+        "source": "node-1765761016757",
+        "target": "node-1765761662677",
+        "sourceHandle": "default_redirect_node-1765761016757"
+      },
+      {
+        "id": "edge-1765761703632",
+        "source": "node-1765761662677",
+        "target": "node-1765761703632",
+        "sourceHandle": "default_redirect_node-1765761662677"
+      },
+      {
+        "source": "node-1765761703632",
+        "sourceHandle": "default_redirect_node-1765761703632",
+        "target": "node-1765759817465",
+        "targetHandle": "input_node-1765759817465",
+        "id": "xy-edge__node-1765761703632default_redirect_node-1765761703632-node-1765759817465input_node-1765759817465"
+      },
+      {
+        "source": "node-1765759733259",
+        "sourceHandle": "default_redirect_node-1765759733259",
+        "target": "node-1765759817465",
+        "targetHandle": "input_node-1765759817465",
+        "id": "xy-edge__node-1765759733259default_redirect_node-1765759733259-node-1765759817465input_node-1765759817465"
+      },
+      {
+        "source": "start",
+        "sourceHandle": "output_start",
+        "target": "node-1765757218047",
+        "targetHandle": "input_node-1765757218047",
+        "id": "xy-edge__startoutput_start-node-1765757218047input_node-1765757218047"
+      },
+      {
+        "id": "edge-1765769992211",
+        "source": "node-1765759817465",
+        "target": "node-1765769992211",
+        "sourceHandle": "default_redirect_node-1765759817465",
+        "selected": false
+      }
+    ]
+  }
+}

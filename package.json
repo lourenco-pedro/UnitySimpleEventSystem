@@ -1,14 +1,40 @@
 {
-  "name": "com.ppl.simpleeventsystem",
-  "version": "1.0.0",
-  "displayName": "Simple Event System",
-"description": "A simple event system for Unity that enables decoupling by allowing components to communicate through events without direct references.",
-  "unity": "2021.3",
-  "author": {
-    "name": "Pedro Pereira Lourenço",
-    "email": "dev.pedropereralourenco@gmail.com",
-    "url": "https://github.com/lourenco-pedro"
+  "name": "imagination",
+  "private": true,
+  "version": "0.0.0",
+  "type": ".cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "electron:build": "tsc -p electron/tsconfig.json",
+    "electron:start": "electron electron/dist/main.js",
+    "electron": "npm-run-all -p dev electron:dev",
+    "electron:dev": "npm-run-all -p electron:build electron:start"
   },
-"keywords": ["event", "system", "unity", "decoupling", "communication", "messaging", "observer", "package"],
-  "license": "MIT"
+  "dependencies": {
+    "@ant-design/icons": "^6.1.0",
+    "@xyflow/react": "^12.10.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.10.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "electron": "^39.2.6",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "npm-run-all": "^4.1.5",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.46.4",
+    "vite": "^7.2.4"
+  }
 }

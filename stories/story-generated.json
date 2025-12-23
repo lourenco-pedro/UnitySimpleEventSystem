@@ -1,0 +1,246 @@
+{
+  "story": {
+    "startingFrameId": "frame_start",
+    "frames": [
+      {
+        "id": "frame_start",
+        "defaultRedirect": "frame_wakeup",
+        "characters": [],
+        "background": "/backgrounds/corridor_red.png",
+        "speech": {
+          "text": "Darkness. Then pain. Your head throbs as the smell of iron fills your nose.",
+          "who": "",
+          "answers": []
+        }
+      },
+
+      {
+        "id": "frame_wakeup",
+        "defaultRedirect": "frame_lyra_intro",
+        "characters": [],
+        "background": "/backgrounds/corridor_red.png",
+        "speech": {
+          "text": "You open your eyes. Stone walls. Red torches. A corridor that seems endless.",
+          "who": "",
+          "answers": []
+        }
+      },
+
+      {
+        "id": "frame_lyra_intro",
+        "defaultRedirect": "frame_first_choice",
+        "characters": [
+          {
+            "characterImage": "/characters/lyra/lyra_neutral.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/backgrounds/corridor_red.png",
+        "speech": {
+          "text": "Interesting... You woke up faster than the others.",
+          "who": "Lyra",
+          "answers": []
+        }
+      },
+
+      {
+        "id": "frame_first_choice",
+        "defaultRedirect": "",
+        "characters": [
+          {
+            "characterImage": "/characters/lyra/lyra_smile.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/backgrounds/corridor_red.png",
+        "speech": {
+          "text": "Tell me. What is the first thing you feel right now?",
+          "who": "Lyra",
+          "answers": [
+            {
+              "answerId": "a_fear",
+              "text": "Fear",
+              "redirect": "frame_fear_path"
+            },
+            {
+              "answerId": "a_anger",
+              "text": "Anger",
+              "redirect": "frame_anger_path"
+            }
+          ]
+        }
+      },
+
+      {
+        "id": "frame_fear_path",
+        "defaultRedirect": "frame_trust_choice",
+        "characters": [
+          {
+            "characterImage": "/characters/lyra/lyra_soft.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/backgrounds/corridor_red.png",
+        "speech": {
+          "text": "Fear is honest. I like honest people. They scream better.",
+          "who": "Lyra",
+          "answers": []
+        }
+      },
+
+      {
+        "id": "frame_anger_path",
+        "defaultRedirect": "frame_trust_choice",
+        "characters": [
+          {
+            "characterImage": "/characters/lyra/lyra_angry.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/backgrounds/corridor_red.png",
+        "speech": {
+          "text": "Anger? Good. Anger makes people sloppy. And mistakes are… painful.",
+          "who": "Lyra",
+          "answers": []
+        }
+      },
+
+      {
+        "id": "frame_trust_choice",
+        "defaultRedirect": "",
+        "characters": [
+          {
+            "characterImage": "/characters/lyra/lyra_neutral.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/backgrounds/corridor_red.png",
+        "speech": {
+          "text": "I could help you leave this place. Or I could lock that door forever. Do you trust me?",
+          "who": "Lyra",
+          "answers": [
+            {
+              "answerId": "a_trust",
+              "text": "I trust you",
+              "redirect": "frame_trust"
+            },
+            {
+              "answerId": "a_distrust",
+              "text": "I don’t trust you",
+              "redirect": "frame_distrust"
+            }
+          ]
+        }
+      },
+
+      {
+        "id": "frame_trust",
+        "defaultRedirect": "frame_final_choice",
+        "characters": [
+          {
+            "characterImage": "/characters/lyra/lyra_smile_dark.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/backgrounds/corridor_red.png",
+        "speech": {
+          "text": "That was your first mistake. But mistakes are how we learn.",
+          "who": "Lyra",
+          "answers": []
+        }
+      },
+
+      {
+        "id": "frame_distrust",
+        "defaultRedirect": "frame_final_choice",
+        "characters": [
+          {
+            "characterImage": "/characters/lyra/lyra_serious.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/backgrounds/corridor_red.png",
+        "speech": {
+          "text": "Smart. Distrust keeps you alive… for a little longer.",
+          "who": "Lyra",
+          "answers": []
+        }
+      },
+
+      {
+        "id": "frame_final_choice",
+        "defaultRedirect": "",
+        "characters": [
+          {
+            "characterImage": "/characters/lyra/lyra_blade.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/backgrounds/corridor_red.png",
+        "speech": {
+          "text": "One last choice. Fight me… or kneel.",
+          "who": "Lyra",
+          "answers": [
+            {
+              "answerId": "a_fight",
+              "text": "Fight",
+              "redirect": "frame_fight_ending"
+            },
+            {
+              "answerId": "a_kneel",
+              "text": "Kneel",
+              "redirect": "frame_kneel_ending"
+            }
+          ]
+        }
+      },
+
+      {
+        "id": "frame_fight_ending",
+        "defaultRedirect": "",
+        "characters": [],
+        "background": "/backgrounds/black.png",
+        "speech": {
+          "text": "Steel flashes. Pain explodes. You don’t remember falling — only the sound of laughter echoing forever.",
+          "who": "",
+          "answers": []
+        }
+      },
+
+      {
+        "id": "frame_kneel_ending",
+        "defaultRedirect": "",
+        "characters": [
+          {
+            "characterImage": "/characters/lyra/lyra_victory.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/backgrounds/corridor_red.png",
+        "speech": {
+          "text": "Good choice. The corridor opens. You survived. But you belong to me now.",
+          "who": "Lyra",
+          "answers": []
+        }
+      }
+    ]
+  }
+}

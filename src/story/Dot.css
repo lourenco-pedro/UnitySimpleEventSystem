@@ -1,0 +1,38 @@
+.pc_dot_outter{
+    border-style: solid;
+    position: absolute;
+    border-radius: 100%;
+    border-width: 1px;
+    border-color: white;
+    /* padding: 4px; */
+    width: 32px;
+    height: 32px;
+    z-index: 12;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.pc_dot_outter:hover {
+    transform: scale(1.2);
+}
+
+.pc_dot_inner{
+    border-style: solid;
+    border-radius: 100%;
+    border-width: 1px;
+    border-color: white;
+    background-color: rgba(0, 0, 0, .7);
+    padding: 4px;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.pc_dot_outter:hover .pc_dot_inner {
+    cursor: pointer;
+    transform: scale(1.15);
+}
+

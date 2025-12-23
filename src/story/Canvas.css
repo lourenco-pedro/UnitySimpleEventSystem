@@ -1,0 +1,6 @@
+.canvas{
+    position: relative;
+    display: block;
+    background-color: black;
+    overflow: hidden;
+}

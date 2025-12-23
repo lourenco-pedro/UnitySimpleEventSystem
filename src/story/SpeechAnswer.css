@@ -1,0 +1,32 @@
+.speech-answer{
+    margin: 2px;
+    border-color: #914827;
+    border-width: 1px;
+    border-style: solid;
+    color: #f1e5c4;
+    background-color: rgba(0, 0, 0, .8);
+    transition: all .2s;
+    opacity: 1;
+    transform: scale(1);
+}
+
+.speech-answer:hover{
+    opacity: .8;
+    border-color: #914827;
+}
+
+.speech-answer:focus{
+    border-color: #914827;
+    outline: none;
+}
+
+.speech-answer:active
+{
+    transform: scale(1.05);
+}
+
+.speech-answer .answer-line {
+    font-size: 20px;
+    font-weight: 100;
+    font-family: 'Roboto';
+}

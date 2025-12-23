@@ -1,0 +1,45 @@
+.cover{
+    height: 100%;
+    width: 100%;
+}
+
+.cover-view{
+    width: 100vw;
+    height: 100vh;
+}
+
+.red{
+    background-color: red;
+}
+
+.zindex-12{
+    z-index: 12;
+}
+
+.zindex-15{
+    z-index: 15;
+}
+
+.position-abslotue{
+    position: absolute;
+}
+
+.position-relative{
+    position: relative;
+}
+
+.font-roboto-slab{
+    font-family: 'RobotoSlab';
+}
+
+.font-weight-700{
+    font-weight: 700;
+}
+
+.font-weight-400{
+    font-weight: 400;
+}
+
+.color-pink-strong{
+    color: #FF00BC;
+}

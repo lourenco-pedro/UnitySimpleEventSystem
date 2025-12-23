@@ -1,0 +1,2127 @@
+{
+  "story": {
+    "startingFrameId": "node-1766031910070",
+    "frames": [
+      {
+        "id": "node-1765942543789",
+        "defaultRedirect": "node-1765942591241",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_15.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Aaah olá belo dormecido. Finalmente acordou.",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1765942591241",
+        "defaultRedirect": "node-1765942634949",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_11.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Sabe, eu estava pensando. Talvez você possa ser útil para mim, no final das contas.",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1765942634949",
+        "defaultRedirect": "node-1765942693265",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_10.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Não vai ser preciso te matar agora. Se a gente tiver o seu sangue, talvez conseguimos terminar o ritual",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1765942693265",
+        "defaultRedirect": "node-1765942737221",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_14.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Assim mamãe vai ver que na verdade eu sou melhor que as minhas irmãs!",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1765942737221",
+        "defaultRedirect": "end_chapter",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_15.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "...",
+          "who": "Bela Dimitrescu",
+          "answers": [
+            {
+              "answerId": "answer_5ab925c6-5f6a-49fc-a01f-0cee2f6deb24",
+              "redirect": "node-1765942902117",
+              "text": "O que vocÊ está falando?"
+            }
+          ]
+        }
+      },
+      {
+        "id": "node-1765942902117",
+        "defaultRedirect": "node-1765942941809",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_14.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Interprete isso como um plano muito bom!",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1765942941809",
+        "defaultRedirect": "end_chapter",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_11.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Afinal, o que essa menina é de você?",
+          "who": "Bela Dimitrescu",
+          "answers": [
+            {
+              "answerId": "answer_676f2bd1-13c5-47d1-adf4-494840b2de3b",
+              "redirect": "node-1765943022665",
+              "text": "Ela... ela é a minha filha"
+            }
+          ]
+        }
+      },
+      {
+        "id": "node-1765943022665",
+        "defaultRedirect": "node-1766027328496",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_4.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Ela... é a sua filha!?!",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766027328496",
+        "defaultRedirect": "node-1766027369087",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_6.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Eu não sabia que era sua filha...",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766027369087",
+        "defaultRedirect": "end_chapter",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_6.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Eu não sei se consigo fazer isso com uma criança...",
+          "who": "Bela Dimitrescu",
+          "answers": [
+            {
+              "answerId": "answer_603639f2-b810-48a3-b319-058b9765254c",
+              "redirect": "node-1766027482423",
+              "text": "Você não é assassina"
+            },
+            {
+              "answerId": "answer_14645f1e-6958-4bc3-9098-d97a57d5828b",
+              "redirect": "node-1766027536695",
+              "text": "Por favor, me ajude"
+            }
+          ]
+        }
+      },
+      {
+        "id": "node-1766027482423",
+        "defaultRedirect": "node-1766027668083",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_4.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Como ousa dizer que não sou... Eu quero ser assassina...",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766027536695",
+        "defaultRedirect": "node-1766030592770",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_4.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "...",
+          "who": "Bela Dimitrescu",
+          "answers": [
+            {
+              "answerId": "answer_8a4bed3d-72a7-418c-9425-ba00cd9d6e45",
+              "redirect": "node-1766030592770",
+              "text": "Olha, eu posso ter perdido minha mulher."
+            }
+          ]
+        }
+      },
+      {
+        "id": "node-1766027668083",
+        "defaultRedirect": "node-1766027750416",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_9.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Preciso ser uma assassina, preciso mostrar para a mãe que sou capaz",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766027750416",
+        "defaultRedirect": "end_chapter",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_10.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Nem que para isso eu precise matar...uma criança?",
+          "who": "Bela Dimitrescu",
+          "answers": [
+            {
+              "answerId": "answer_f1edd3d6-b4f9-45e4-9195-5def73b70461",
+              "redirect": "node-1766027946963",
+              "text": "NÃO!! NÃO SEJA ESSA PESSOA!!"
+            }
+          ]
+        }
+      },
+      {
+        "id": "node-1766027946963",
+        "defaultRedirect": "node-1766028005027",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_13.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Para de ser tão dramático. Eu também não vou gostar de fazer isso... mas será necessário",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766028005027",
+        "defaultRedirect": "end_chapter",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_12.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Você não me conhece para dizer essas coisas de mim!",
+          "who": "Bela Dimitrescu",
+          "answers": [
+            {
+              "answerId": "answer_e2cd6457-61a1-4080-a3fd-dc7f4344647c",
+              "redirect": "node-1766028752443",
+              "text": "Eu sei que você é uma assassina maluca..."
+            }
+          ]
+        }
+      },
+      {
+        "id": "node-1766028752443",
+        "defaultRedirect": "node-1766029639918",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_1.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "E você descobriu isso só agora?",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766029639918",
+        "defaultRedirect": "node-1766031545150",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_11.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Olha, a não ser que você tenha alguma outra ideia, essa é a única solução",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766030592770",
+        "defaultRedirect": "node-1766030633834",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_4.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "...",
+          "who": "Bela Dimitrescu",
+          "answers": [
+            {
+              "answerId": "answer_799912a5-862a-42eb-afbb-61fd5e76cbbc",
+              "redirect": "node-1766030633834",
+              "text": "A Rose pode ter perdido a sua mãe,."
+            }
+          ]
+        }
+      },
+      {
+        "id": "node-1766030633834",
+        "defaultRedirect": "end_chapter",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_6.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "...",
+          "who": "Bela Dimitrescu",
+          "answers": [
+            {
+              "answerId": "answer_5ce5649e-d3db-4853-817c-1ed11031bfd5",
+              "redirect": "node-1766030830195",
+              "text": "Mas por favor, não me deixe sem a minha fila..."
+            }
+          ]
+        }
+      },
+      {
+        "id": "node-1766030830195",
+        "defaultRedirect": "node-1766031248279",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_6.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Mas a minha mãe...",
+          "who": "Bela Dimitrescu",
+          "answers": [
+            {
+              "answerId": "answer_970afa44-470b-4ed7-82b6-b948476ba3cb",
+              "redirect": "node-1766031248279",
+              "text": "Podemos bolar um plano"
+            }
+          ]
+        }
+      },
+      {
+        "id": "node-1766031248279",
+        "defaultRedirect": "node-1766031302374",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_4.png",
+            "position": "RIGHT",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          },
+          {
+            "characterId": "cassandra",
+            "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_00.png",
+            "position": "LEFT",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "O que vocês estão conversando?",
+          "who": "Cassandra Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766031302374",
+        "defaultRedirect": "node-1766031362982",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_6.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          },
+          {
+            "characterId": "cassandra",
+            "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_11.png",
+            "position": "LEFT",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Na... Nada... Só estava vendo o nosso prisioneiro",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766031362982",
+        "defaultRedirect": "node-1766031401238",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "cassandra",
+            "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_03.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          },
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_6.png",
+            "position": "RIGHT",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Você sabe que a mamãe não quer nos ver conversando com ele",
+          "who": "Cassandra Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766031401238",
+        "defaultRedirect": "end_chapter",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "cassandra",
+            "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_13.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          },
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_6.png",
+            "position": "RIGHT",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Vamos precisar dele para a o Ritual.",
+          "who": "Cassandra Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766031545150",
+        "defaultRedirect": "node-1766031595496",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "cassandra",
+            "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_00.png",
+            "position": "LEFT",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          },
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_3.png",
+            "position": "RIGHT",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "O que vocês estão conversando?",
+          "who": "Cassandra Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766031595496",
+        "defaultRedirect": "node-1766031677386",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_12.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          },
+          {
+            "characterId": "cassandra",
+            "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_11.png",
+            "position": "LEFT",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Nada, minha irmã. Só estava certificando que o nosso porquinho não vá a lugar nenhum",
+          "who": "Bela Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766031677386",
+        "defaultRedirect": "node-1766031770050",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_15.png",
+            "position": "RIGHT",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          },
+          {
+            "characterId": "cassandra",
+            "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_02.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Ótimo. Você sabe que a mamãe não gosta quando conversamos com nossos prisioneiros",
+          "who": "Cassandra Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766031770050",
+        "defaultRedirect": "node-1766031804458",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/index.png",
+            "position": "RIGHT",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          },
+          {
+            "characterId": "cassandra",
+            "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_13.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Vamos precisar dele para nosso ritual.",
+          "who": "Cassandra Dimitrescu",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766031910070",
+        "defaultRedirect": "node-1765942543789",
+        "progressionId": "",
+        "characters": [],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Empty frame",
+          "who": "Narrator",
+          "answers": []
+        },
+        "containerText": "A história começa logo após as filhas de Dimitrescu: Bela, Cassandra e Daniela — terem capturado Ethan e o levado aos aposentos da gigante dama. Elas pretendem realizar um ritual com o seu sangue, um processo que faz parte de um plano maior da grande mãe Miranda."
+      }
+    ],
+    "variables": {
+      "bela": "Bela's love"
+    }
+  },
+  "editor": {
+    "nodes": [
+      {
+        "id": "start",
+        "type": "startNode",
+        "position": {
+          "x": -907.2997321246909,
+          "y": -469.56017535247236
+        },
+        "data": {
+          "frame": {
+            "id": "",
+            "defaultRedirect": "end_chapter",
+            "background": null,
+            "characters": [],
+            "progressionId": ""
+          }
+        },
+        "measured": {
+          "width": 100,
+          "height": 90
+        },
+        "selected": true,
+        "dragging": false
+      },
+      {
+        "id": "node-1765942543789",
+        "type": "frameNode",
+        "position": {
+          "x": 31.156967453380986,
+          "y": -306.92167845709304
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765942543789",
+            "defaultRedirect": "node-1765942591241",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_15.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Aaah olá belo dormecido. Finalmente acordou.",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765942591241",
+        "type": "frameNode",
+        "position": {
+          "x": 288.0709254768934,
+          "y": -300.1009539077963
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765942591241",
+            "defaultRedirect": "node-1765942634949",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_11.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Sabe, eu estava pensando. Talvez você possa ser útil para mim, no final das contas.",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765942634949",
+        "type": "frameNode",
+        "position": {
+          "x": 513.1862687367083,
+          "y": -299.1078800893084
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765942634949",
+            "defaultRedirect": "node-1765942693265",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_10.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Não vai ser preciso te matar agora. Se a gente tiver o seu sangue, talvez conseguimos terminar o ritual",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765942693265",
+        "type": "frameNode",
+        "position": {
+          "x": 771.1862687367081,
+          "y": -299.1078800893084
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765942693265",
+            "defaultRedirect": "node-1765942737221",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_14.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Assim mamãe vai ver que na verdade eu sou melhor que as minhas irmãs!",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765942737221",
+        "type": "frameNode",
+        "position": {
+          "x": 997.4148651078331,
+          "y": 305.9809806392903
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765942737221",
+            "defaultRedirect": "end_chapter",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_15.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "...",
+              "who": "Bela Dimitrescu",
+              "answers": [
+                {
+                  "answerId": "answer_5ab925c6-5f6a-49fc-a01f-0cee2f6deb24",
+                  "redirect": "node-1765942902117",
+                  "text": "O que vocÊ está falando?"
+                }
+              ]
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 585
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765942902117",
+        "type": "frameNode",
+        "position": {
+          "x": 1253.6068994374643,
+          "y": -338.4878092500121
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765942902117",
+            "defaultRedirect": "node-1765942941809",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_14.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Interprete isso como um plano muito bom!",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765942941809",
+        "type": "frameNode",
+        "position": {
+          "x": 1453.5330860533988,
+          "y": 315.2464613375739
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765942941809",
+            "defaultRedirect": "end_chapter",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_11.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Afinal, o que essa menina é de você?",
+              "who": "Bela Dimitrescu",
+              "answers": [
+                {
+                  "answerId": "answer_676f2bd1-13c5-47d1-adf4-494840b2de3b",
+                  "redirect": "node-1765943022665",
+                  "text": "Ela... ela é a minha filha"
+                }
+              ]
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 585
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765943022665",
+        "type": "frameNode",
+        "position": {
+          "x": 1689.3580150658418,
+          "y": -172.76675544148776
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765943022665",
+            "defaultRedirect": "node-1766027328496",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_4.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Ela... é a sua filha!?!",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766027328496",
+        "type": "frameNode",
+        "position": {
+          "x": 1898.9875356767877,
+          "y": -224.03048533980916
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766027328496",
+            "defaultRedirect": "node-1766027369087",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_6.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Eu não sabia que era sua filha...",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766027369087",
+        "type": "frameNode",
+        "position": {
+          "x": 2103.296690426431,
+          "y": -223.61706027871992
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766027369087",
+            "defaultRedirect": "end_chapter",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_6.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Eu não sei se consigo fazer isso com uma criança...",
+              "who": "Bela Dimitrescu",
+              "answers": [
+                {
+                  "answerId": "answer_603639f2-b810-48a3-b319-058b9765254c",
+                  "redirect": "node-1766027482423",
+                  "text": "Você não é assassina"
+                },
+                {
+                  "answerId": "answer_14645f1e-6958-4bc3-9098-d97a57d5828b",
+                  "redirect": "node-1766027536695",
+                  "text": "Por favor, me ajude"
+                }
+              ]
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 604
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766027482423",
+        "type": "frameNode",
+        "position": {
+          "x": 2370.780990466863,
+          "y": -586.4675716092158
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766027482423",
+            "defaultRedirect": "node-1766027668083",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_4.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Como ousa dizer que não sou... Eu quero ser assassina...",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766027536695",
+        "type": "frameNode",
+        "position": {
+          "x": 2356.66439952927,
+          "y": 197.02072232192478
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766027536695",
+            "defaultRedirect": "node-1766030592770",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_4.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "...",
+              "who": "Bela Dimitrescu",
+              "answers": [
+                {
+                  "answerId": "answer_8a4bed3d-72a7-418c-9425-ba00cd9d6e45",
+                  "redirect": "node-1766030592770",
+                  "text": "Olha, eu posso ter perdido minha mulher."
+                }
+              ]
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 600
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766027668083",
+        "type": "frameNode",
+        "position": {
+          "x": 2618.4840383037263,
+          "y": -575.8365022758306
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766027668083",
+            "defaultRedirect": "node-1766027750416",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_9.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Preciso ser uma assassina, preciso mostrar para a mãe que sou capaz",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766027750416",
+        "type": "frameNode",
+        "position": {
+          "x": 2872.0343510826374,
+          "y": -585.241170434369
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766027750416",
+            "defaultRedirect": "end_chapter",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_10.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Nem que para isso eu precise matar...uma criança?",
+              "who": "Bela Dimitrescu",
+              "answers": [
+                {
+                  "answerId": "answer_f1edd3d6-b4f9-45e4-9195-5def73b70461",
+                  "redirect": "node-1766027946963",
+                  "text": "NÃO!! NÃO SEJA ESSA PESSOA!!"
+                }
+              ]
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 585
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766027946963",
+        "type": "frameNode",
+        "position": {
+          "x": 3115.9454442698416,
+          "y": -559.280523845601
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766027946963",
+            "defaultRedirect": "node-1766028005027",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_13.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Para de ser tão dramático. Eu também não vou gostar de fazer isso... mas será necessário",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766028005027",
+        "type": "frameNode",
+        "position": {
+          "x": 3350.4131723934665,
+          "y": -542.744615287914
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766028005027",
+            "defaultRedirect": "end_chapter",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_12.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Você não me conhece para dizer essas coisas de mim!",
+              "who": "Bela Dimitrescu",
+              "answers": [
+                {
+                  "answerId": "answer_e2cd6457-61a1-4080-a3fd-dc7f4344647c",
+                  "redirect": "node-1766028752443",
+                  "text": "Eu sei que você é uma assassina maluca..."
+                }
+              ]
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 600
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766028752443",
+        "type": "frameNode",
+        "position": {
+          "x": 3893.6922266122983,
+          "y": -442.3766290357617
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766028752443",
+            "defaultRedirect": "node-1766029639918",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_1.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "E você descobriu isso só agora?",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766029639918",
+        "type": "frameNode",
+        "position": {
+          "x": 4118.32882724665,
+          "y": -296.41409807001963
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766029639918",
+            "defaultRedirect": "node-1766031545150",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_11.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Olha, a não ser que você tenha alguma outra ideia, essa é a única solução",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766030592770",
+        "type": "frameNode",
+        "position": {
+          "x": 2614.148309577438,
+          "y": 241.98151604082454
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766030592770",
+            "defaultRedirect": "node-1766030633834",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_4.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "...",
+              "who": "Bela Dimitrescu",
+              "answers": [
+                {
+                  "answerId": "answer_799912a5-862a-42eb-afbb-61fd5e76cbbc",
+                  "redirect": "node-1766030633834",
+                  "text": "A Rose pode ter perdido a sua mãe,."
+                }
+              ]
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 585
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766030633834",
+        "type": "frameNode",
+        "position": {
+          "x": 2854.2987493381042,
+          "y": 340.9446093487917
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766030633834",
+            "defaultRedirect": "end_chapter",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_6.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "...",
+              "who": "Bela Dimitrescu",
+              "answers": [
+                {
+                  "answerId": "answer_5ce5649e-d3db-4853-817c-1ed11031bfd5",
+                  "redirect": "node-1766030830195",
+                  "text": "Mas por favor, não me deixe sem a minha fila..."
+                }
+              ]
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 600
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766030830195",
+        "type": "frameNode",
+        "position": {
+          "x": 3102.366236563409,
+          "y": 486.09047953381
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766030830195",
+            "defaultRedirect": "node-1766031248279",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_6.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Mas a minha mãe...",
+              "who": "Bela Dimitrescu",
+              "answers": [
+                {
+                  "answerId": "answer_970afa44-470b-4ed7-82b6-b948476ba3cb",
+                  "redirect": "node-1766031248279",
+                  "text": "Podemos bolar um plano"
+                }
+              ]
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 585
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766031248279",
+        "type": "frameNode",
+        "position": {
+          "x": 4469.335959859018,
+          "y": 407.8230209954726
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766031248279",
+            "defaultRedirect": "node-1766031302374",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_4.png",
+                "position": "RIGHT",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              },
+              {
+                "characterId": "cassandra",
+                "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_00.png",
+                "position": "LEFT",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "O que vocês estão conversando?",
+              "who": "Cassandra Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766031302374",
+        "type": "frameNode",
+        "position": {
+          "x": 4985.669691863913,
+          "y": 364.42990456469346
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766031302374",
+            "defaultRedirect": "node-1766031362982",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_6.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              },
+              {
+                "characterId": "cassandra",
+                "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_11.png",
+                "position": "LEFT",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Na... Nada... Só estava vendo o nosso prisioneiro",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766031362982",
+        "type": "frameNode",
+        "position": {
+          "x": 5285.4799625181395,
+          "y": 388.55257001963133
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766031362982",
+            "defaultRedirect": "node-1766031401238",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "cassandra",
+                "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_03.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              },
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_6.png",
+                "position": "RIGHT",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Você sabe que a mamãe não quer nos ver conversando com ele",
+              "who": "Cassandra Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766031401238",
+        "type": "frameNode",
+        "position": {
+          "x": 5589.885026592354,
+          "y": 467.81275651442667
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766031401238",
+            "defaultRedirect": "end_chapter",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "cassandra",
+                "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_13.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              },
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_6.png",
+                "position": "RIGHT",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Vamos precisar dele para a o Ritual.",
+              "who": "Cassandra Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766031545150",
+        "type": "frameNode",
+        "position": {
+          "x": 4463.899722720956,
+          "y": -205.85714645120964
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766031545150",
+            "defaultRedirect": "node-1766031595496",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "cassandra",
+                "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_00.png",
+                "position": "LEFT",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              },
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_3.png",
+                "position": "RIGHT",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "O que vocês estão conversando?",
+              "who": "Cassandra Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766031595496",
+        "type": "frameNode",
+        "position": {
+          "x": 4729.263995708619,
+          "y": -201.05910774885004
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766031595496",
+            "defaultRedirect": "node-1766031677386",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_12.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              },
+              {
+                "characterId": "cassandra",
+                "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_11.png",
+                "position": "LEFT",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Nada, minha irmã. Só estava certificando que o nosso porquinho não vá a lugar nenhum",
+              "who": "Bela Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766031677386",
+        "type": "frameNode",
+        "position": {
+          "x": 4986.1917577901395,
+          "y": -241.16532303278703
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766031677386",
+            "defaultRedirect": "node-1766031770050",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/char_bella_15.png",
+                "position": "RIGHT",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              },
+              {
+                "characterId": "cassandra",
+                "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_02.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Ótimo. Você sabe que a mamãe não gosta quando conversamos com nossos prisioneiros",
+              "who": "Cassandra Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766031770050",
+        "type": "frameNode",
+        "position": {
+          "x": 5564.1427297676355,
+          "y": -180.8563418275893
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766031770050",
+            "defaultRedirect": "node-1766031804458",
+            "progressionId": "",
+            "characters": [
+              {
+                "characterId": "bela",
+                "characterImage": "/src/assets/story/characters/bela/index.png",
+                "position": "RIGHT",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              },
+              {
+                "characterId": "cassandra",
+                "characterImage": "/src/assets/story/characters/cassandra/char_cassandra_13.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Vamos precisar dele para nosso ritual.",
+              "who": "Cassandra Dimitrescu",
+              "answers": []
+            }
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 551
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1766031910070",
+        "type": "textContainerNode",
+        "position": {
+          "x": -524.9627897848013,
+          "y": -325.59479341998815
+        },
+        "data": {
+          "frame": {
+            "id": "node-1766031910070",
+            "defaultRedirect": "node-1765942543789",
+            "progressionId": "",
+            "characters": [],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Empty frame",
+              "who": "Narrator",
+              "answers": []
+            },
+            "containerText": "A história começa logo após as filhas de Dimitrescu: Bela, Cassandra e Daniela — terem capturado Ethan e o levado aos aposentos da gigante dama. Elas pretendem realizar um ritual com o seu sangue, um processo que faz parte de um plano maior da grande mãe Miranda."
+          }
+        },
+        "measured": {
+          "width": 250,
+          "height": 671
+        },
+        "selected": false,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge-1765942591241",
+        "source": "node-1765942543789",
+        "target": "node-1765942591241",
+        "sourceHandle": "default_redirect_node-1765942543789"
+      },
+      {
+        "id": "edge-1765942634949",
+        "source": "node-1765942591241",
+        "target": "node-1765942634949",
+        "sourceHandle": "default_redirect_node-1765942591241"
+      },
+      {
+        "id": "edge-1765942693265",
+        "source": "node-1765942634949",
+        "target": "node-1765942693265",
+        "sourceHandle": "default_redirect_node-1765942634949"
+      },
+      {
+        "id": "edge-1765942737221",
+        "source": "node-1765942693265",
+        "target": "node-1765942737221",
+        "sourceHandle": "default_redirect_node-1765942693265"
+      },
+      {
+        "id": "edge-1765942941809",
+        "source": "node-1765942902117",
+        "target": "node-1765942941809",
+        "sourceHandle": "default_redirect_node-1765942902117"
+      },
+      {
+        "source": "node-1765942737221",
+        "sourceHandle": "answer_5ab925c6-5f6a-49fc-a01f-0cee2f6deb24",
+        "target": "node-1765942902117",
+        "targetHandle": "input_node-1765942902117",
+        "id": "xy-edge__node-1765942737221answer_5ab925c6-5f6a-49fc-a01f-0cee2f6deb24-node-1765942902117input_node-1765942902117"
+      },
+      {
+        "source": "node-1765942941809",
+        "sourceHandle": "answer_676f2bd1-13c5-47d1-adf4-494840b2de3b",
+        "target": "node-1765943022665",
+        "targetHandle": "input_node-1765943022665",
+        "id": "xy-edge__node-1765942941809answer_676f2bd1-13c5-47d1-adf4-494840b2de3b-node-1765943022665input_node-1765943022665",
+        "selected": false
+      },
+      {
+        "id": "edge-1766027328497",
+        "source": "node-1765943022665",
+        "target": "node-1766027328496",
+        "sourceHandle": "default_redirect_node-1765943022665"
+      },
+      {
+        "id": "edge-1766027369087",
+        "source": "node-1766027328496",
+        "target": "node-1766027369087",
+        "sourceHandle": "default_redirect_node-1766027328496"
+      },
+      {
+        "id": "edge-1766027482423",
+        "source": "node-1766027369087",
+        "target": "node-1766027482423",
+        "sourceHandle": "answer_603639f2-b810-48a3-b319-058b9765254c"
+      },
+      {
+        "source": "node-1766027369087",
+        "sourceHandle": "answer_14645f1e-6958-4bc3-9098-d97a57d5828b",
+        "target": "node-1766027536695",
+        "targetHandle": "input_node-1766027536695",
+        "id": "xy-edge__node-1766027369087answer_14645f1e-6958-4bc3-9098-d97a57d5828b-node-1766027536695input_node-1766027536695"
+      },
+      {
+        "id": "edge-1766027668083",
+        "source": "node-1766027482423",
+        "target": "node-1766027668083",
+        "sourceHandle": "default_redirect_node-1766027482423"
+      },
+      {
+        "id": "edge-1766027750416",
+        "source": "node-1766027668083",
+        "target": "node-1766027750416",
+        "sourceHandle": "default_redirect_node-1766027668083"
+      },
+      {
+        "id": "edge-1766027946963",
+        "source": "node-1766027750416",
+        "target": "node-1766027946963",
+        "sourceHandle": "answer_f1edd3d6-b4f9-45e4-9195-5def73b70461"
+      },
+      {
+        "id": "edge-1766029639918",
+        "source": "node-1766028752443",
+        "target": "node-1766029639918",
+        "sourceHandle": "default_redirect_node-1766028752443"
+      },
+      {
+        "source": "node-1766027946963",
+        "sourceHandle": "default_redirect_node-1766027946963",
+        "target": "node-1766028005027",
+        "targetHandle": "input_node-1766028005027",
+        "id": "xy-edge__node-1766027946963default_redirect_node-1766027946963-node-1766028005027input_node-1766028005027"
+      },
+      {
+        "source": "node-1766027536695",
+        "sourceHandle": "answer_8a4bed3d-72a7-418c-9425-ba00cd9d6e45",
+        "target": "node-1766030592770",
+        "targetHandle": "input_node-1766030592770",
+        "id": "xy-edge__node-1766027536695answer_8a4bed3d-72a7-418c-9425-ba00cd9d6e45-node-1766030592770input_node-1766030592770"
+      },
+      {
+        "source": "node-1766030592770",
+        "sourceHandle": "answer_799912a5-862a-42eb-afbb-61fd5e76cbbc",
+        "target": "node-1766030633834",
+        "targetHandle": "input_node-1766030633834",
+        "id": "xy-edge__node-1766030592770answer_799912a5-862a-42eb-afbb-61fd5e76cbbc-node-1766030633834input_node-1766030633834"
+      },
+      {
+        "id": "edge-1766030830195",
+        "source": "node-1766030633834",
+        "target": "node-1766030830195",
+        "sourceHandle": "answer_5ce5649e-d3db-4853-817c-1ed11031bfd5"
+      },
+      {
+        "source": "node-1766028005027",
+        "sourceHandle": "answer_e2cd6457-61a1-4080-a3fd-dc7f4344647c",
+        "target": "node-1766028752443",
+        "targetHandle": "input_node-1766028752443",
+        "id": "xy-edge__node-1766028005027answer_e2cd6457-61a1-4080-a3fd-dc7f4344647c-node-1766028752443input_node-1766028752443"
+      },
+      {
+        "id": "edge-1766031302374",
+        "source": "node-1766031248279",
+        "target": "node-1766031302374",
+        "sourceHandle": "default_redirect_node-1766031248279"
+      },
+      {
+        "id": "edge-1766031362982",
+        "source": "node-1766031302374",
+        "target": "node-1766031362982",
+        "sourceHandle": "default_redirect_node-1766031302374",
+        "selected": false
+      },
+      {
+        "id": "edge-1766031401238",
+        "source": "node-1766031362982",
+        "target": "node-1766031401238",
+        "sourceHandle": "default_redirect_node-1766031362982",
+        "selected": false
+      },
+      {
+        "source": "node-1766030830195",
+        "sourceHandle": "answer_970afa44-470b-4ed7-82b6-b948476ba3cb",
+        "target": "node-1766031248279",
+        "targetHandle": "input_node-1766031248279",
+        "id": "xy-edge__node-1766030830195answer_970afa44-470b-4ed7-82b6-b948476ba3cb-node-1766031248279input_node-1766031248279"
+      },
+      {
+        "id": "edge-1766031545150",
+        "source": "node-1766029639918",
+        "target": "node-1766031545150",
+        "sourceHandle": "default_redirect_node-1766029639918"
+      },
+      {
+        "id": "edge-1766031595496",
+        "source": "node-1766031545150",
+        "target": "node-1766031595496",
+        "sourceHandle": "default_redirect_node-1766031545150"
+      },
+      {
+        "id": "edge-1766031677386",
+        "source": "node-1766031595496",
+        "target": "node-1766031677386",
+        "sourceHandle": "default_redirect_node-1766031595496"
+      },
+      {
+        "id": "edge-1766031770050",
+        "source": "node-1766031677386",
+        "target": "node-1766031770050",
+        "sourceHandle": "default_redirect_node-1766031677386"
+      },
+      {
+        "id": "edge-1766031910070",
+        "source": "start",
+        "target": "node-1766031910070",
+        "sourceHandle": "output_start"
+      },
+      {
+        "source": "node-1766031910070",
+        "sourceHandle": "default_redirect_node-1766031910070",
+        "target": "node-1765942543789",
+        "targetHandle": "input_node-1765942543789",
+        "id": "xy-edge__node-1766031910070default_redirect_node-1766031910070-node-1765942543789input_node-1765942543789"
+      }
+    ]
+  }
+}

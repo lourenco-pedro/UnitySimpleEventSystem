@@ -1,0 +1,124 @@
+textarea, input {
+    background-color: #2d333b;
+    color: white;
+    border: 1px solid #444c56;
+}
+
+.nodeBody {
+    position: relative;
+    padding: 10px;
+    font-size: 10px;
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+    top: -10px;
+    background-color: #24292E;
+    border: 1px solid #24292E;
+    color: white;
+}
+
+.textContainerNode {
+    border-radius: 5px;
+    width: 250px;
+    max-width: 250px;
+    background: linear-gradient(135deg, #FFB380 0%, #FFD1A6 50%, #FDAEAA 100%);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+}
+
+.frameNode {
+    border-radius: 5px;
+    width: 150px;
+    max-width: 150px;
+    background: linear-gradient(135deg, #80FFB3 0%, #A6FFD1 50%, #b4fda1 100%);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+}
+
+.progressionNode{
+    border-radius: 15px;
+    width: 200px;
+    max-width: 200px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+    background-color: #9c27b0;
+}
+
+
+.pointAndClickNode{
+    color: white;
+    border-radius: 15px;
+    width: 200px;
+    max-width: 200px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+    background: linear-gradient(135deg, #3f51b5 0%, #5c6bc0 50%, #7986cb 100%);
+}
+
+.startNode {
+    width: 100px;
+    border-radius: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+    background-color: #24292E;
+    color: white;
+}
+
+.frameNode>header {
+    background: linear-gradient(135deg, #80FFB3 0%, #A6FFD1 50%, #b4fda1 100%);
+    padding: 5px 10px;
+}
+
+.frameNode>footer {
+    background: linear-gradient(135deg, #80FFB3 0%, #A6FFD1 50%, #b4fda1 100%);
+    padding: 5px 10px;
+}
+
+.textContainerNode>header {
+    padding: 5px 10px;
+}
+
+.progressionNode>header {
+    background: linear-gradient(135deg, #9c27b0 0%, #ba68c8 50%, #b281bb 100%);
+    color: #fff;
+    padding: 5px 10px;
+}
+
+.pointAndClickNode>header {
+    padding: 5px 10px;
+}
+
+.frame-footer {
+    position: relative;
+    top: -8px;
+}
+
+.horizontal {
+    display: flex;
+}
+
+.m_h_2 {
+    margin-right: 2px;
+    margin-left: 2px;
+}
+
+.node-header {
+    font-size: 8px;
+    padding: 2px;
+    height: 30px;
+    font-size: 12px;
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+}
+
+.node-input {
+    width: 95%;
+    resize: none;
+    fontSize: 8px;
+}
+
+.node-wireframe {
+    border-width: 1px;
+    border-style: solid;
+}
+
+.margin-b {
+    margin-bottom: 5px;
+}
+.margin-b2x {
+    margin-bottom: 10px;
+}

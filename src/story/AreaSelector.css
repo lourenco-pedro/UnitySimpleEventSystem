@@ -1,0 +1,87 @@
+.pc_areaSelector{
+    background-color: rgba(0, 0, 0, .5);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.pc_areaSelector:hover{
+    background-color: rgba(0, 0, 0, .7);
+}
+
+.pc_areaSelector > label{
+    width: 100%;
+    height: 100%;
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+.pc_areaSelector:hover > label{
+    transform: scale(1.05);
+}
+
+.pc_areaSelector_bottom{
+    width: 200px;
+    height: 25px;
+    position: absolute;
+    bottom: 0;
+    left: calc(100% / 2 - 100px);
+    z-index: 12;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pc_areaSelector_bottom:hover{
+    background-color: rgba(255, 255, 255, .2);
+    transform: translateY(2px);
+}
+
+.pc_areaSelector_right{
+    width: 25px;
+    height: 200px;
+    position: absolute;
+    right: 0;
+    top: calc(100% / 2 - 100px);
+    z-index: 12;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pc_areaSelector_right:hover{
+    background-color: rgba(255, 255, 255, .2);
+    transform: translateX(2px);
+}
+
+.pc_areaSelector_left{
+    width: 25px;
+    height: 200px;
+    position: absolute;
+    left: 0;
+    top: calc(100% / 2 - 100px);
+    z-index: 12;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pc_areaSelector_left:hover{
+    background-color: rgba(255, 255, 255, .2);
+    transform: translateX(-2px);
+}
+
+.pc_areaSelector_top{
+    width: 200px;
+    height: 25px;
+    position: absolute;
+    top: 0;
+    left: calc(100% / 2 - 100px);
+    z-index: 12;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pc_areaSelector_top:hover{
+    background-color: rgba(255, 255, 255, .2);
+    transform: translateY(-2px);
+}

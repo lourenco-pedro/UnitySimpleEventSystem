@@ -1,0 +1,143 @@
+{
+  "story": {
+    "startingFrameId": "node-1766283629926",
+    "frames": [
+      {
+        "id": "node-1766283629926",
+        "defaultRedirect": "node-1766283634538",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_10.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Empty frame",
+          "who": "Narrator",
+          "answers": []
+        }
+      },
+      {
+        "id": "",
+        "defaultRedirect": "end_chapter",
+        "background": null,
+        "characters": [],
+        "progressionId": ""
+      },
+      {
+        "id": "node-1766283629926",
+        "defaultRedirect": "node-1766283634538",
+        "progressionId": "",
+        "characters": [
+          {
+            "characterId": "bela",
+            "characterImage": "/src/assets/story/characters/bela/char_bella_10.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Empty frame",
+          "who": "Narrator",
+          "answers": []
+        }
+      },
+      {
+        "id": "node-1766283634538",
+        "defaultRedirect": "node-1766283648498",
+        "progressionId": "",
+        "characters": [],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Empty frame",
+          "who": "Narrator",
+          "answers": []
+        },
+        "containerText": "dsadsadsa"
+      },
+      {
+        "id": "node-1766283648498",
+        "defaultRedirect": "end_chapter",
+        "progressionId": "",
+        "characters": [],
+        "background": null,
+        "speech": {
+          "text": "Empty frame",
+          "who": "Narrator",
+          "answers": []
+        },
+        "progressionData": {
+          "operation": "ADD",
+          "value": 0,
+          "variableId": "aa"
+        }
+      }
+    ],
+    "variables": {
+      "aa": "aa"
+    }
+  },
+  "editor": {
+    "nodes": [
+      {
+        "id": "start",
+        "type": "startNode",
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "node-1766283629926",
+        "type": "frameNode",
+        "position": {
+          "x": 126,
+          "y": -93.5
+        }
+      },
+      {
+        "id": "node-1766283634538",
+        "type": "textContainerNode",
+        "position": {
+          "x": 337.25065576069,
+          "y": -89.36607528600192
+        }
+      },
+      {
+        "id": "node-1766283648498",
+        "type": "progressionNode",
+        "position": {
+          "x": 674.4975918092535,
+          "y": -55.26245253951796
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge-1766283629926",
+        "source": "start",
+        "target": "node-1766283629926",
+        "sourceHandle": "output_start"
+      },
+      {
+        "id": "edge-1766283634538",
+        "source": "node-1766283629926",
+        "target": "node-1766283634538",
+        "sourceHandle": "default_redirect_node-1766283629926"
+      },
+      {
+        "id": "edge-1766283648498",
+        "source": "node-1766283634538",
+        "target": "node-1766283648498",
+        "sourceHandle": "default_redirect_node-1766283634538"
+      }
+    ]
+  }
+}

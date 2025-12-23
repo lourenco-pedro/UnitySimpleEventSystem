@@ -1,0 +1,366 @@
+{
+  "story": {
+    "startingFrameId": "node-1765932365693",
+    "frames": [
+      {
+        "id": "node-1765932365693",
+        "defaultRedirect": "node-1765932384488",
+        "characters": [
+          {
+            "characterImage": "/src/assets/story/characters/daniela/char_daniela_00.png",
+            "position": "CENTER",
+            "scaleFactor": 1,
+            "positionYOffset": 0
+          }
+        ],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Empty frame",
+          "who": "Narrator",
+          "answers": []
+        },
+        "progressionId": "var"
+      },
+      {
+        "id": "node-1765932384488",
+        "defaultRedirect": "node-1765932394553",
+        "characters": [],
+        "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+        "speech": {
+          "text": "Empty frame",
+          "who": "Narrator",
+          "answers": []
+        },
+        "containerText": "Now a text"
+      },
+      {
+        "id": "node-1765932394553",
+        "defaultRedirect": "node-1765932408201",
+        "characters": [],
+        "background": null,
+        "speech": {
+          "text": "Empty frame",
+          "who": "Narrator",
+          "answers": []
+        },
+        "progressionData": {
+          "variableId": "var",
+          "operation": "ADD",
+          "value": 1
+        }
+      },
+      {
+        "id": "node-1765932408201",
+        "defaultRedirect": "node-1765932427816",
+        "characters": [],
+        "background": null,
+        "speech": {
+          "text": "Empty frame",
+          "who": "Narrator",
+          "answers": []
+        },
+        "progressionData": {
+          "variableId": "var",
+          "operation": "ADD",
+          "value": 9
+        }
+      },
+      {
+        "id": "node-1765932427816",
+        "defaultRedirect": "node-1765934148276",
+        "characters": [],
+        "background": null,
+        "speech": {
+          "text": "Empty frame",
+          "who": "Narrator",
+          "answers": []
+        },
+        "progressionData": {
+          "variableId": "var",
+          "operation": "SUBTRACT",
+          "value": 1
+        }
+      },
+      {
+        "id": "node-1765934148276",
+        "defaultRedirect": "node-1765932365693",
+        "characters": [],
+        "background": null,
+        "speech": {
+          "text": "Empty frame",
+          "who": "Narrator",
+          "answers": []
+        },
+        "progressionData": {
+          "variableId": "var",
+          "operation": "SET",
+          "value": 5
+        }
+      }
+    ],
+    "variables": {
+      "var": "var"
+    }
+  },
+  "editor": {
+    "nodes": [
+      {
+        "id": "start",
+        "type": "startNode",
+        "position": {
+          "x": -185.286427038214,
+          "y": -282.8139552030202
+        },
+        "data": {
+          "frame": {
+            "id": "",
+            "defaultRedirect": "end_chapter",
+            "background": null,
+            "characters": []
+          }
+        },
+        "measured": {
+          "width": 100,
+          "height": 90
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765932365693",
+        "type": "frameNode",
+        "position": {
+          "x": 32.14238197452403,
+          "y": -272.786427038214
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765932365693",
+            "defaultRedirect": "node-1765932384488",
+            "characters": [
+              {
+                "characterImage": "/src/assets/story/characters/daniela/char_daniela_00.png",
+                "position": "CENTER",
+                "scaleFactor": 1,
+                "positionYOffset": 0
+              }
+            ],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Empty frame",
+              "who": "Narrator",
+              "answers": []
+            },
+            "progressionId": "var"
+          }
+        },
+        "measured": {
+          "width": 150,
+          "height": 522
+        },
+        "selected": true,
+        "dragging": false
+      },
+      {
+        "id": "node-1765932384488",
+        "type": "textContainerNode",
+        "position": {
+          "x": 264.6804920892271,
+          "y": -276.76344462458974
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765932384488",
+            "defaultRedirect": "node-1765932394553",
+            "characters": [],
+            "background": "/src/assets/story/backgrounds/castle_00_desktop.png",
+            "speech": {
+              "text": "Empty frame",
+              "who": "Narrator",
+              "answers": []
+            },
+            "containerText": "Now a text"
+          }
+        },
+        "measured": {
+          "width": 250,
+          "height": 671
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765932394553",
+        "type": "progressionNode",
+        "position": {
+          "x": 578.4822022531846,
+          "y": -276.1521123925147
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765932394553",
+            "defaultRedirect": "node-1765932408201",
+            "characters": [],
+            "background": null,
+            "speech": {
+              "text": "Empty frame",
+              "who": "Narrator",
+              "answers": []
+            },
+            "progressionData": {
+              "variableId": "var",
+              "operation": "ADD",
+              "value": 1
+            }
+          }
+        },
+        "measured": {
+          "width": 200,
+          "height": 285
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765932408201",
+        "type": "progressionNode",
+        "position": {
+          "x": 821.9644045063691,
+          "y": -273.3754157722915
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765932408201",
+            "defaultRedirect": "node-1765932427816",
+            "characters": [],
+            "background": null,
+            "speech": {
+              "text": "Empty frame",
+              "who": "Narrator",
+              "answers": []
+            },
+            "progressionData": {
+              "variableId": "var",
+              "operation": "ADD",
+              "value": 9
+            }
+          }
+        },
+        "measured": {
+          "width": 200,
+          "height": 285
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765932427816",
+        "type": "progressionNode",
+        "position": {
+          "x": 1084.9644045063692,
+          "y": -273.3754157722915
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765932427816",
+            "defaultRedirect": "node-1765934148276",
+            "characters": [],
+            "background": null,
+            "speech": {
+              "text": "Empty frame",
+              "who": "Narrator",
+              "answers": []
+            },
+            "progressionData": {
+              "variableId": "var",
+              "operation": "SUBTRACT",
+              "value": 1
+            }
+          }
+        },
+        "measured": {
+          "width": 200,
+          "height": 285
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "node-1765934148276",
+        "type": "progressionNode",
+        "position": {
+          "x": 1356.3839134180744,
+          "y": -273.29801336105834
+        },
+        "data": {
+          "frame": {
+            "id": "node-1765934148276",
+            "defaultRedirect": "node-1765932365693",
+            "characters": [],
+            "background": null,
+            "speech": {
+              "text": "Empty frame",
+              "who": "Narrator",
+              "answers": []
+            },
+            "progressionData": {
+              "variableId": "var",
+              "operation": "SET",
+              "value": 5
+            }
+          }
+        },
+        "measured": {
+          "width": 200,
+          "height": 285
+        },
+        "selected": false,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge-1765932365693",
+        "source": "start",
+        "target": "node-1765932365693",
+        "sourceHandle": "output_start",
+        "selected": false
+      },
+      {
+        "id": "edge-1765932384488",
+        "source": "node-1765932365693",
+        "target": "node-1765932384488",
+        "sourceHandle": "default_redirect_node-1765932365693",
+        "selected": false
+      },
+      {
+        "id": "edge-1765932394553",
+        "source": "node-1765932384488",
+        "target": "node-1765932394553",
+        "sourceHandle": "default_redirect_node-1765932384488",
+        "selected": false
+      },
+      {
+        "id": "edge-1765932408201",
+        "source": "node-1765932394553",
+        "target": "node-1765932408201",
+        "sourceHandle": "default_redirect_node-1765932394553",
+        "selected": false
+      },
+      {
+        "id": "edge-1765932427817",
+        "source": "node-1765932408201",
+        "target": "node-1765932427816",
+        "sourceHandle": "default_redirect_node-1765932408201",
+        "selected": false
+      },
+      {
+        "id": "edge-1765934148276",
+        "source": "node-1765932427816",
+        "target": "node-1765934148276",
+        "sourceHandle": "default_redirect_node-1765932427816",
+        "selected": false
+      }
+    ]
+  }
+}

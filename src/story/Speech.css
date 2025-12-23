@@ -1,0 +1,54 @@
+.speech{
+    z-index: 13;
+    position: absolute;
+    color: #f1e5c4;
+    bottom: 0;
+    border-width: 2;
+    border-style: solid;
+    /* border-image: linear-gradient(135deg, #f8cf5e, #f1cb84, #FFD700) 1; */
+    border-radius: 25px;
+    border-color: #f8cf5e;
+    text-align: center;
+    align-content: center;
+    transform-origin: top left;
+    background-color: rgba(0, 0, 0, .8);
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+.speech section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.speech .speech-line {
+    font-size: 28px;
+    font-family: 'RobotoSlab';
+}
+
+.name-container{
+    position: absolute;
+    left: 0px;
+    top: -35px;
+    padding-right: 50px;
+}
+
+.name-container p{
+    margin-left: 10px;
+}
+
+.name-container img{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+.name-container p{
+    position: relative;
+    top: -18px;
+    left: 25px;
+    font-size: 24px;
+}
